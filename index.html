@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz">
+        <div class="quizContainer">
+            <h2 id="heading">Quiz App</h2>
+            <hr>
+            <div class="cont">
+                <h4 id="question">Question Goes Here</h4>
+                <h5 id="quesNum"><span class="curQues"></span><span class="totQues"></span></h5>
+            </div>
+
+            <div class="options" id="options">
+
+            </div>
+            <div class="btnCenter">
+                <button onclick="next()" id="next">Next</button>
+            </div>
+
+            <div class="score"></div>
+            <div class="play">
+             <button onclick="play()" id="playAgain">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+</body>
+<script src="app.js"></script>
+
+</html>
